@@ -55,11 +55,11 @@
     }
   },
   "fx": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "rates": {
       "EUR": 1.0,
-      "CHF": 0.9321,
-      "AUD": 1.6661
+      "CHF": 0.9326,
+      "AUD": 1.6723
     },
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   }
